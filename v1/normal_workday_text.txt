@@ -1,0 +1,200 @@
+
+========================================================================
+Day 1/5 — Alex's Workday
+Start stats: Energy 100 | Happiness 70 | Productivity 85
+========================================================================
+[06:00] Wake Up              @ home     for  15m
+    ΔEnergy   -5.0 | ΔHappiness   +7.8 | Prod x1.00
+    -> Energy  95.0 | Happiness  77.8 | Productivity  85.0
+[06:15] Morning Routine      @ home     for  45m
+    ΔEnergy  -10.0 | ΔHappiness   +5.5 | Prod x1.00
+    -> Energy  85.0 | Happiness  83.3 | Productivity  85.0
+[07:00] Breakfast            @ home     for  30m
+    ΔEnergy  +20.0 | ΔHappiness   +5.5 | Prod x1.00
+    -> Energy 100.0 | Happiness  88.8 | Productivity  85.0
+[07:30] Commute To Work      @ transit  for  58m (delay +13m)
+    ΔEnergy  -16.9 | ΔHappiness   -9.1 | Prod x1.00
+    -> Energy  83.0 | Happiness  79.7 | Productivity  85.0
+[08:15] Work Morning         @ office   for 240m
+    ΔEnergy  -25.0 | ΔHappiness  +27.8 | Prod x1.10
+    -> Energy  58.0 | Happiness 100.0 | Productivity  93.5
+[12:15] Lunch                @ office   for  60m
+    ΔEnergy  +25.0 | ΔHappiness   +6.7 | Prod x1.00
+    -> Energy  83.0 | Happiness 100.0 | Productivity  93.5
+[13:15] Work Afternoon       @ office   for 210m
+    ΔEnergy  -30.0 | ΔHappiness   +8.4 | Prod x0.90
+    -> Energy  53.0 | Happiness 100.0 | Productivity  84.2
+[17:00] Commute Home         @ transit  for  61m (delay +16m)
+    ΔEnergy  -17.4 | ΔHappiness  -13.6 | Prod x1.00
+    -> Energy  35.6 | Happiness  86.5 | Productivity  84.2
+[18:00] Dinner               @ home     for  45m
+    ΔEnergy  +20.0 | ΔHappiness  +27.0 | Prod x1.00
+    -> Energy  55.6 | Happiness 100.0 | Productivity  84.2
+[19:00] Evening Leisure      @ home     for 120m
+    ΔEnergy  -10.0 | ΔHappiness  +31.2 | Prod x1.00
+    -> Energy  45.6 | Happiness 100.0 | Productivity  84.2
+[22:00] Sleep                @ home     for 480m
+    ΔEnergy  +35.0 | ΔHappiness  +14.3 | Prod x1.00
+    -> Energy  80.7 | Happiness 100.0 | Productivity  84.2
+------------------------------------------------------------------------
+End of day 1: Energy 80.7, Happiness 100.0, Productivity 84.2
+
+========================================================================
+Day 2/5 — Alex's Workday
+Start stats: Energy 100 | Happiness 70 | Productivity 85
+========================================================================
+[06:00] Wake Up              @ home     for  15m
+    ΔEnergy   -5.0 | ΔHappiness   +9.0 | Prod x1.00
+    -> Energy  95.0 | Happiness  79.0 | Productivity  85.0
+[06:15] Morning Routine      @ home     for  45m
+    ΔEnergy  -10.0 | ΔHappiness  +13.4 | Prod x1.00
+    -> Energy  85.0 | Happiness  92.4 | Productivity  85.0
+[07:00] Breakfast            @ home     for  30m
+    ΔEnergy  +20.0 | ΔHappiness   +9.0 | Prod x1.00
+    -> Energy 100.0 | Happiness 100.0 | Productivity  85.0
+[07:30] Commute To Work      @ transit  for  45m
+    ΔEnergy  -15.0 | ΔHappiness   -2.6 | Prod x1.00
+    -> Energy  85.0 | Happiness  97.4 | Productivity  85.0
+[08:15] Work Morning         @ office   for 240m
+    ΔEnergy  -25.0 | ΔHappiness  +25.2 | Prod x1.10
+    -> Energy  60.0 | Happiness 100.0 | Productivity  93.5
+[12:15] Lunch                @ office   for  60m
+    ΔEnergy  +25.0 | ΔHappiness   +8.2 | Prod x1.00
+    -> Energy  85.0 | Happiness 100.0 | Productivity  93.5
+[13:15] Work Afternoon       @ office   for 210m
+    ΔEnergy  -30.0 | ΔHappiness   +8.4 | Prod x0.90
+    -> Energy  55.0 | Happiness 100.0 | Productivity  84.2
+[17:00] Commute Home         @ transit  for  45m
+    ΔEnergy  -15.0 | ΔHappiness  -10.7 | Prod x1.00
+    -> Energy  40.0 | Happiness  89.3 | Productivity  84.2
+[18:00] Dinner               @ home     for  45m
+    ΔEnergy  +20.0 | ΔHappiness  +30.3 | Prod x1.00
+    -> Energy  60.0 | Happiness 100.0 | Productivity  84.2
+[19:00] Evening Leisure      @ home     for 120m
+    ΔEnergy  -10.0 | ΔHappiness  +22.0 | Prod x1.00
+    -> Energy  50.0 | Happiness 100.0 | Productivity  84.2
+[22:00] Sleep                @ home     for 480m
+    ΔEnergy  +35.0 | ΔHappiness   +7.6 | Prod x1.00
+    -> Energy  85.0 | Happiness 100.0 | Productivity  84.2
+------------------------------------------------------------------------
+End of day 2: Energy 85.0, Happiness 100.0, Productivity 84.2
+
+========================================================================
+Day 3/5 — Alex's Workday
+Start stats: Energy 100 | Happiness 70 | Productivity 85
+========================================================================
+[06:00] Wake Up              @ home     for  15m
+    ΔEnergy   -5.0 | ΔHappiness   +2.2 | Prod x1.00
+    -> Energy  95.0 | Happiness  72.2 | Productivity  85.0
+[06:15] Morning Routine      @ home     for  45m
+    ΔEnergy  -10.0 | ΔHappiness  +11.9 | Prod x1.00
+    -> Energy  85.0 | Happiness  84.1 | Productivity  85.0
+[07:00] Breakfast            @ home     for  30m
+    ΔEnergy  +20.0 | ΔHappiness   +5.3 | Prod x1.00
+    -> Energy 100.0 | Happiness  89.3 | Productivity  85.0
+[07:30] Commute To Work      @ transit  for  69m (delay +24m)
+    ΔEnergy  -18.6 | ΔHappiness  -14.1 | Prod x1.00
+    -> Energy  81.4 | Happiness  75.3 | Productivity  85.0
+[08:15] Work Morning         @ office   for 240m
+    ΔEnergy  -25.0 | ΔHappiness  +29.5 | Prod x1.10
+    -> Energy  56.4 | Happiness 100.0 | Productivity  93.5
+[12:15] Lunch                @ office   for  60m
+    ΔEnergy  +25.0 | ΔHappiness  +12.6 | Prod x1.00
+    -> Energy  81.4 | Happiness 100.0 | Productivity  93.5
+[13:15] Work Afternoon       @ office   for 210m
+    ΔEnergy  -30.0 | ΔHappiness  +11.0 | Prod x0.90
+    -> Energy  51.4 | Happiness 100.0 | Productivity  84.2
+[17:00] Commute Home         @ transit  for  45m
+    ΔEnergy  -15.0 | ΔHappiness   -2.6 | Prod x1.00
+    -> Energy  36.4 | Happiness  97.4 | Productivity  84.2
+[18:00] Dinner               @ home     for  45m
+    ΔEnergy  +20.0 | ΔHappiness  +32.2 | Prod x1.00
+    -> Energy  56.4 | Happiness 100.0 | Productivity  84.2
+[19:00] Evening Leisure      @ home     for 120m
+    ΔEnergy  -10.0 | ΔHappiness  +31.6 | Prod x1.00
+    -> Energy  46.4 | Happiness 100.0 | Productivity  84.2
+[22:00] Sleep                @ home     for 480m
+    ΔEnergy  +35.0 | ΔHappiness  +14.1 | Prod x1.00
+    -> Energy  81.4 | Happiness 100.0 | Productivity  84.2
+------------------------------------------------------------------------
+End of day 3: Energy 81.4, Happiness 100.0, Productivity 84.2
+
+========================================================================
+Day 4/5 — Alex's Workday
+Start stats: Energy 100 | Happiness 70 | Productivity 85
+========================================================================
+[06:00] Wake Up              @ home     for  15m
+    ΔEnergy   -5.0 | ΔHappiness   -4.1 | Prod x1.00
+    -> Energy  95.0 | Happiness  65.9 | Productivity  85.0
+[06:15] Morning Routine      @ home     for  45m
+    ΔEnergy  -10.0 | ΔHappiness   +9.6 | Prod x1.00
+    -> Energy  85.0 | Happiness  75.5 | Productivity  85.0
+[07:00] Breakfast            @ home     for  30m
+    ΔEnergy  +20.0 | ΔHappiness   +5.8 | Prod x1.00
+    -> Energy 100.0 | Happiness  81.3 | Productivity  85.0
+[07:30] Commute To Work      @ transit  for  62m (delay +17m)
+    ΔEnergy  -17.6 | ΔHappiness   -6.1 | Prod x1.00
+    -> Energy  82.5 | Happiness  75.2 | Productivity  85.0
+[08:15] Work Morning         @ office   for 240m
+    ΔEnergy  -25.0 | ΔHappiness  +17.6 | Prod x1.10
+    -> Energy  57.5 | Happiness  92.8 | Productivity  93.5
+[12:15] Lunch                @ office   for  60m
+    ΔEnergy  +25.0 | ΔHappiness  +14.1 | Prod x1.00
+    -> Energy  82.5 | Happiness 100.0 | Productivity  93.5
+[13:15] Work Afternoon       @ office   for 210m
+    ΔEnergy  -30.0 | ΔHappiness  +16.7 | Prod x0.90
+    -> Energy  52.5 | Happiness 100.0 | Productivity  84.2
+[17:00] Commute Home         @ transit  for  66m (delay +21m)
+    ΔEnergy  -18.1 | ΔHappiness  -15.0 | Prod x1.00
+    -> Energy  34.3 | Happiness  85.0 | Productivity  84.2
+[18:00] Dinner               @ home     for  45m
+    ΔEnergy  +20.0 | ΔHappiness  +20.3 | Prod x1.00
+    -> Energy  54.3 | Happiness 100.0 | Productivity  84.2
+[19:00] Evening Leisure      @ home     for 120m
+    ΔEnergy  -10.0 | ΔHappiness  +38.7 | Prod x1.00
+    -> Energy  44.3 | Happiness 100.0 | Productivity  84.2
+[22:00] Sleep                @ home     for 480m
+    ΔEnergy  +35.0 | ΔHappiness  +13.0 | Prod x1.00
+    -> Energy  79.3 | Happiness 100.0 | Productivity  84.2
+------------------------------------------------------------------------
+End of day 4: Energy 79.3, Happiness 100.0, Productivity 84.2
+
+========================================================================
+Day 5/5 — Alex's Workday
+Start stats: Energy 100 | Happiness 70 | Productivity 85
+========================================================================
+[06:00] Wake Up              @ home     for  15m
+    ΔEnergy   -5.0 | ΔHappiness   +7.2 | Prod x1.00
+    -> Energy  95.0 | Happiness  77.2 | Productivity  85.0
+[06:15] Morning Routine      @ home     for  45m
+    ΔEnergy  -10.0 | ΔHappiness   +8.4 | Prod x1.00
+    -> Energy  85.0 | Happiness  85.6 | Productivity  85.0
+[07:00] Breakfast            @ home     for  30m
+    ΔEnergy  +20.0 | ΔHappiness  +14.6 | Prod x1.00
+    -> Energy 100.0 | Happiness 100.0 | Productivity  85.0
+[07:30] Commute To Work      @ transit  for  67m (delay +22m)
+    ΔEnergy  -18.3 | ΔHappiness  -19.0 | Prod x1.00
+    -> Energy  81.7 | Happiness  81.0 | Productivity  85.0
+[08:15] Work Morning         @ office   for 240m
+    ΔEnergy  -25.0 | ΔHappiness  +28.5 | Prod x1.10
+    -> Energy  56.7 | Happiness 100.0 | Productivity  93.5
+[12:15] Lunch                @ office   for  60m
+    ΔEnergy  +25.0 | ΔHappiness  +18.8 | Prod x1.00
+    -> Energy  81.7 | Happiness 100.0 | Productivity  93.5
+[13:15] Work Afternoon       @ office   for 210m
+    ΔEnergy  -30.0 | ΔHappiness   +4.4 | Prod x0.90
+    -> Energy  51.7 | Happiness 100.0 | Productivity  84.2
+[17:00] Commute Home         @ transit  for  45m
+    ΔEnergy  -15.0 | ΔHappiness   +0.4 | Prod x1.00
+    -> Energy  36.7 | Happiness 100.0 | Productivity  84.2
+[18:00] Dinner               @ home     for  45m
+    ΔEnergy  +20.0 | ΔHappiness  +16.1 | Prod x1.00
+    -> Energy  56.7 | Happiness 100.0 | Productivity  84.2
+[19:00] Evening Leisure      @ home     for 120m
+    ΔEnergy  -10.0 | ΔHappiness  +36.4 | Prod x1.00
+    -> Energy  46.7 | Happiness 100.0 | Productivity  84.2
+[22:00] Sleep                @ home     for 480m
+    ΔEnergy  +35.0 | ΔHappiness  +16.1 | Prod x1.00
+    -> Energy  81.7 | Happiness 100.0 | Productivity  84.2
+------------------------------------------------------------------------
+End of day 5: Energy 81.7, Happiness 100.0, Productivity 84.2

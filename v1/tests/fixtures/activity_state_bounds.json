@@ -1,0 +1,32 @@
+{
+  "state": {
+    "energy": 95.0,
+    "happiness": 50.0,
+    "productivity": 95.0
+  },
+  "variability": {
+    "mood_variation": 0,
+    "energy_drain_factor": 1.0,
+    "commute_delay_probability": 0,
+    "commute_delay_minutes": [0, 0],
+    "state_bounds": {
+      "energy": { "min": 10, "max": 90 },
+      "happiness": { "min": 20, "max": 80 },
+      "productivity": { "min": 30, "max": 70 }
+    }
+  },
+  "activity": {
+    "activity": "work_morning",
+    "start_time": "08:00",
+    "duration_minutes": 60,
+    "location": "office",
+    "energy_change": 20,
+    "happiness_change": 40,
+    "productivity_multiplier": 2.0
+  },
+  "expected": {
+    "energy": 90,
+    "happiness": 80,
+    "productivity": 70
+  }
+}

@@ -1,0 +1,38 @@
+{
+  "config": {
+    "simulation": { "days_to_simulate": 1, "random_seed": 1 },
+    "person": {
+      "name": "Alex",
+      "energy": 95,
+      "happiness": 50,
+      "productivity": 95,
+      "state_bounds": {
+        "energy": { "min": 10, "max": 90 },
+        "happiness": { "min": 20, "max": 80 },
+        "productivity": { "min": 30, "max": 70 }
+      }
+    },
+    "schedule": [
+      {
+        "activity": "work_morning",
+        "start_time": "08:00",
+        "duration_minutes": 60,
+        "location": "office",
+        "energy_change": 20,
+        "happiness_change": 40,
+        "productivity_multiplier": 2.0
+      }
+    ],
+    "variability": {
+      "mood_variation": 0,
+      "energy_drain_factor": 1.0,
+      "commute_delay_probability": 0,
+      "commute_delay_minutes": [0, 0]
+    }
+  },
+  "expected_end": {
+    "energy": 90,
+    "happiness": 80,
+    "productivity": 70
+  }
+}
